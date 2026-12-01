@@ -15,7 +15,7 @@
 <details>
 <summary>Complete historical measurements</summary>
 
-Period: 2016-06-07T03:00:00Z to 2026-11-30T02:59:59Z.
+Period: 2016-06-07T03:00:00Z to 2026-12-01T02:59:59Z.
 Time zone: America/Sao\_Paulo.
 
 Best day: 2026-09-19 — 21 hrs 43 mins.
@@ -24,41 +24,41 @@ Best day: 2026-09-19 — 21 hrs 43 mins.
 
 | Name | Time | Share |
 | --- | --- | --- |
-| TypeScript | 5,622 hrs 1 mins | 43.20% |
-| Java | 1,272 hrs 50 mins | 9.78% |
+| TypeScript | 5,623 hrs 5 mins | 43.18% |
+| Java | 1,272 hrs 50 mins | 9.77% |
 | JavaScript | 869 hrs 30 mins | 6.68% |
-| YAML | 595 hrs 37 mins | 4.58% |
-| Markdown | 567 hrs 18 mins | 4.36% |
-| JSON | 562 hrs 57 mins | 4.33% |
-| Python | 557 hrs 36 mins | 4.29% |
-| Other | 484 hrs 34 mins | 3.72% |
+| YAML | 595 hrs 43 mins | 4.57% |
+| Markdown | 569 hrs 52 mins | 4.38% |
+| JSON | 563 hrs 0 mins | 4.32% |
+| Python | 560 hrs 13 mins | 4.30% |
+| Other | 485 hrs 51 mins | 3.73% |
 | Vue.js | 446 hrs 32 mins | 3.43% |
 | Groovy | 305 hrs 49 mins | 2.35% |
-| SQL | 274 hrs 42 mins | 2.11% |
-| HTML | 224 hrs 31 mins | 1.73% |
+| SQL | 274 hrs 58 mins | 2.11% |
+| HTML | 224 hrs 50 mins | 1.73% |
 | GraphQL | 190 hrs 33 mins | 1.46% |
 | Transact-SQL | 171 hrs 31 mins | 1.32% |
-| Bash | 152 hrs 1 mins | 1.17% |
+| Bash | 152 hrs 8 mins | 1.17% |
 | Terraform | 136 hrs 13 mins | 1.05% |
 | XML | 89 hrs 0 mins | 0.68% |
 | Docker | 53 hrs 20 mins | 0.41% |
-| Text | 42 hrs 26 mins | 0.33% |
+| Text | 42 hrs 52 mins | 0.33% |
 | textmate | 35 hrs 54 mins | 0.28% |
 | CSS | 25 hrs 32 mins | 0.20% |
+| TOML | 24 hrs 49 mins | 0.19% |
 | .env file | 24 hrs 11 mins | 0.19% |
-| TOML | 23 hrs 48 mins | 0.18% |
 | SCSS | 23 hrs 12 mins | 0.18% |
 | Shell Script | 20 hrs 12 mins | 0.16% |
 | Java Server Page | 20 hrs 2 mins | 0.15% |
 | yarn.lock | 18 hrs 25 mins | 0.14% |
 | Kotlin | 17 hrs 4 mins | 0.13% |
-| Rust | 14 hrs 43 mins | 0.11% |
+| Rust | 14 hrs 46 mins | 0.11% |
 | Ruby | 14 hrs 37 mins | 0.11% |
 | HTTP Request | 11 hrs 11 mins | 0.09% |
 | Git Config | 11 hrs 7 mins | 0.09% |
 | Properties | 10 hrs 48 mins | 0.08% |
 | Nucleus | 10 hrs 23 mins | 0.08% |
-| CSV | 10 hrs 5 mins | 0.08% |
+| CSV | 10 hrs 21 mins | 0.08% |
 | GitIgnore file | 9 hrs 12 mins | 0.07% |
 | TSConfig | 8 hrs 59 mins | 0.07% |
 | HCL | 8 hrs 55 mins | 0.07% |
@@ -168,9 +168,9 @@ Best day: 2026-09-19 — 21 hrs 43 mins.
 
 | Name | Time | Share |
 | --- | --- | --- |
-| WebStorm | 8,318 hrs 45 mins | 63.93% |
-| IntelliJ IDEA | 2,061 hrs 44 mins | 15.84% |
-| Claude Code | 1,478 hrs 33 mins | 11.36% |
+| WebStorm | 8,318 hrs 45 mins | 63.88% |
+| IntelliJ IDEA | 2,061 hrs 44 mins | 15.83% |
+| Claude Code | 1,488 hrs 42 mins | 11.43% |
 | Codex | 344 hrs 40 mins | 2.65% |
 | VS Code | 264 hrs 30 mins | 2.03% |
 | PyCharm | 177 hrs 27 mins | 1.36% |
@@ -191,17 +191,17 @@ Best day: 2026-09-19 — 21 hrs 43 mins.
 
 | Name | Time | Share |
 | --- | --- | --- |
-| Mac | 9,013 hrs 42 mins | 69.27% |
-| Linux | 3,648 hrs 54 mins | 28.04% |
-| Windows | 326 hrs 1 mins | 2.51% |
+| Mac | 9,023 hrs 51 mins | 69.29% |
+| Linux | 3,648 hrs 54 mins | 28.02% |
+| Windows | 326 hrs 1 mins | 2.50% |
 | Unknown OS | 24 hrs 9 mins | 0.19% |
 
 #### Activity categories
 
 | Name | Time | Share |
 | --- | --- | --- |
-| Coding | 10,749 hrs 31 mins | 82.61% |
-| AI Coding | 2,218 hrs 44 mins | 17.05% |
+| Coding | 10,749 hrs 31 mins | 82.54% |
+| AI Coding | 2,228 hrs 52 mins | 17.12% |
 | Writing Docs | 40 hrs 52 mins | 0.31% |
 | Writing Tests | 3 hrs 40 mins | 0.03% |
 
@@ -209,19 +209,19 @@ Best day: 2026-09-19 — 21 hrs 43 mins.
 
 | Measurement | Value |
 | --- | --- |
-| AI lines added | 1,418,515 |
-| AI lines deleted | 189,691 |
+| AI lines added | 1,424,629 |
+| AI lines deleted | 190,927 |
 | Human lines added | 11,539,423 |
 | Human lines deleted | 11,117,769 |
-| AI lines changed | 1,595,406 |
-| Input tokens | 33,478,104,132 |
-| Output tokens | 209,145,508 |
-| Estimated AI cost (USD) | $150,578.4807 |
-| AI sessions | 6,650 |
-| Prompts | 56,747 |
-| Total prompt characters | 590,698,957 |
-| Prompt characters (mean) | 10,409 |
-| Prompt characters per session (mean) | 12,673 |
+| AI lines changed | 1,602,756 |
+| Input tokens | 33,485,476,594 |
+| Output tokens | 210,763,887 |
+| Estimated AI cost (USD) | $150,727.1683 |
+| AI sessions | 6,665 |
+| Prompts | 56,949 |
+| Total prompt characters | 591,142,168 |
+| Prompt characters (mean) | 10,380 |
+| Prompt characters per session (mean) | 12,648 |
 | Prompt characters per session (median) | 7,801 |
 | Prompts per session (mean) | 9 |
 | Prompts per session (median) | 3 |
@@ -230,11 +230,11 @@ Best day: 2026-09-19 — 21 hrs 43 mins.
 | --- | --- | --- |
 | GPT | 632,265 | $103,024.2268 |
 | Claude | 522,078 | $19,124.8519 |
-| Opus | 435,050 | $20,418.2638 |
+| Opus | 442,400 | $20,556.5833 |
 | Cursor | 3,480 | $0.0000 |
 | Codex | 1,875 | $6,208.6883 |
 | Fable | 445 | $46.1292 |
-| Sonnet | 192 | $1,000.2762 |
+| Sonnet | 192 | $1,010.6443 |
 | Vscode-Wakatime | 21 | $739.8199 |
 | Haiku | 0 | $16.2246 |
 
