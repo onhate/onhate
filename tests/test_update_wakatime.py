@@ -206,16 +206,18 @@ class FetchTests(unittest.TestCase):
         for error in (URLError("secret"), HTTPError("url", 429, "secret", {}, None),
                       HTTPError("url", 503, "secret", {}, None)):
             with self.subTest(error=type(error).__name__):
-                with patch.object(waka, "urlopen", side_effect=error) as request, patch.object(waka.time, "sleep"):
+                with patch.object(waka, "urlopen", side_effect=error) as request, patch.object(waka.time, "sleep") as sleep:
                     with self.assertRaises(RuntimeError) as caught:
                         waka.fetch_data("stats/all_time", "secret")
                     self.assertNotIn("secret", str(caught.exception))
-                    self.assertEqual(request.call_count, 4)
+                    self.assertEqual(request.call_count, len(waka.RETRY_DELAYS) + 1)
+                    self.assertEqual([c.args[0] for c in sleep.call_args_list], list(waka.RETRY_DELAYS))
 
     def test_stale_responses_never_return_as_fresh(self):
-        with patch.object(waka, "urlopen", side_effect=lambda *a, **k: Response({"data": {"is_up_to_date": False}})), patch.object(waka.time, "sleep"):
+        with patch.object(waka, "urlopen", side_effect=lambda *a, **k: Response({"data": {"is_up_to_date": False}})), patch.object(waka.time, "sleep") as sleep:
             with self.assertRaises(RuntimeError):
                 waka.fetch_data("stats/all_time", "secret")
+            self.assertGreaterEqual(sum(c.args[0] for c in sleep.call_args_list), 300)
 
     def test_invalid_json_and_error_payloads_are_rejected(self):
         for payload in ({"error": "secret"}, {"data": None}):
