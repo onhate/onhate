@@ -318,11 +318,17 @@ def graphic_picture(kind: str, alt: str) -> str:
     ])
 
 
+# WakaTime can take several minutes to recalculate stats, so retries back off
+# over about five minutes before giving up.
+RETRY_DELAYS = (15, 30, 60, 90, 120)
+
+
 def fetch_data(path: str, token: str) -> dict:
     request = Request("https://api.wakatime.com/api/v1/users/current/" + path,
                       headers={"Authorization": f"Bearer {token}", "Accept": "application/json",
                                "User-Agent": "onhate-readme/1.0"})
-    for attempt in range(4):
+    attempts = len(RETRY_DELAYS) + 1
+    for attempt in range(attempts):
         try:
             with urlopen(request, timeout=30) as response:
                 payload = json.load(response)
@@ -342,9 +348,9 @@ def fetch_data(path: str, token: str) -> dict:
             pass
         except (ValueError, AttributeError):
             raise RuntimeError("WakaTime returned invalid JSON or response data. README kept.") from None
-        if attempt < 3:
-            time.sleep(5 * 2 ** attempt)
-    raise RuntimeError("WakaTime data is unavailable or stale after four attempts. README kept.")
+        if attempt < len(RETRY_DELAYS):
+            time.sleep(RETRY_DELAYS[attempt])
+    raise RuntimeError(f"WakaTime data is unavailable or stale after {attempts} attempts. README kept.")
 
 
 def render_stats(stats: dict) -> str:
